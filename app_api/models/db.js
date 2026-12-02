@@ -2,7 +2,7 @@ const mongoose = require('mongoose');
 const readLine = require('readline');
 mongoose.set("strictQuery", false);
 
-//const dbURI = 'mongodb://localhost/Loc8r';
+//const dbURI = 'mongodb://localhost/Loc8r'
 const dbPassword = process.env.MONGODB_PASSWORD;
 const dbURI = `mongodb+srv://duna020801_db_user:${dbPassword}@cluster0.8zvjtzo.mongodb.net/Loc8r`;
 
@@ -44,3 +44,4 @@ process.on('SIGTERM', function () {
 
 require('./locations');
 
+require('./users');
